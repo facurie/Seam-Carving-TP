@@ -1,0 +1,10 @@
+fila 0 -> columna 0
+fila 1 -> columna 1
+fila 2 -> columna 2
+fila 3 -> columna 2
+fila 4 -> columna 2
+fila 5 -> columna 2
+fila 6 -> columna 3
+fila 7 -> columna 3
+fila 8 -> columna 2
+fila 9 -> columna 1
